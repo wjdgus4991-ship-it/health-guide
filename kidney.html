@@ -36,15 +36,25 @@ details{border-bottom:1px solid #d6dcda;padding:10px 0}
 details:last-child{border-bottom:0}
 summary{font-weight:600;cursor:pointer}
 details p{margin:8px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin:0 0 14px}
+.tile{margin:0;border-radius:10px;overflow:hidden;background:var(--paper);border:3px solid transparent}
+.tile img{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:#d6dcda}
+.tile figcaption{font-size:15px;font-weight:600;text-align:center;padding:5px 2px}
+.less{border-color:#f3b28f}
+.more{border-color:#9cc59a}
+.tag{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:2px 10px;margin:0 0 8px}
+.tag.less{background:#fde3d4;color:#a3420e;border:0}
+.tag.more{background:#dcefdb;color:#2f6b2c;border:0}
+.credit{font-size:12px;color:#6b7478;margin-top:8px}
 footer{max-width:640px;margin:0 auto;padding:4px 18px 30px;font-size:14px;color:#4a5458}
 </style>
 </head>
 <body>
 <header><p>건강관리 안내</p><h1>신장</h1></header>
 <main>
-<section><p class="why">신장 기능은 혈압·혈당 관리와 밀접합니다. 진통제를 자주 먹는 습관도 신장에 부담이 됩니다.</p></section><section><h2>알아두면 좋은 기준</h2><table><tr><th>사구체여과율(eGFR)</th><td>60 이상이면 대체로 정상 범위(나이에 따라 다름)</td></tr></table><p class="note">한 번의 결과보다 몇 달 간격으로 다시 본 결과가 중요합니다. 소변 검사의 단백뇨도 함께 봅니다.</p></section><section><h2>먼저 이렇게 해 보세요</h2><ul><li class="first"><b>가장 먼저</b>진통제를 자주 드시는 편이면 줄이고, 물을 충분히 드세요.</li><li>혈압·혈당 관리가 콩팥을 지키는 데 가장 중요합니다.</li></ul></section><section><h2>더 자세히</h2><h3>신장을 지키는 생활</h3><ul><li>혈압과 혈당을 잘 조절하는 것이 신장을 지키는 가장 중요한 방법입니다.</li><li>짠 음식을 줄입니다.</li><li>진통소염제를 오래 자주 먹는 습관은 신장에 부담이 됩니다. 자주 먹는 약은 진료 때 알려 주세요.</li><li>건강보조제·한약은 신장에 부담이 될 수 있으니 의사와 상의합니다.</li><li>여름철 현장에서는 땀을 많이 흘리니 물을 자주 마셔 탈수를 막습니다.</li></ul></section><section class="warn"><h2>이럴 땐 바로 병원에 가세요</h2><p>몸이 붓거나 소변 양이 눈에 띄게 줄면 진료를 받으세요.</p></section><section><h2>병원에 갈 때</h2><p>가까운 내과(신장내과)에서 상담받을 수 있습니다.</p><ul><li>건강진단 결과표(개인표)를 가져가세요.</li><li>지금 먹고 있는 약·영양제 이름을 적어 가거나 사진으로 찍어 가세요.</li><li>언제부터 어떤 증상이 있었는지 간단히 적어 가면 진료가 빨라집니다.</li></ul></section><section><h2>도움받는 곳</h2><ul><li><a href="https://health.kdca.go.kr" rel="noopener">국가건강정보포털(질병관리청)</a></li></ul></section>
+<section><p class="why">신장 기능은 혈압·혈당 관리와 밀접합니다. 진통제를 자주 먹는 습관도 신장에 부담이 됩니다.</p></section><section><h2>알아두면 좋은 기준</h2><table><tr><th>사구체여과율(eGFR)</th><td>60 이상이면 대체로 정상 범위(나이에 따라 다름)</td></tr></table><p class="note">한 번의 결과보다 몇 달 간격으로 다시 본 결과가 중요합니다. 소변 검사의 단백뇨도 함께 봅니다.</p></section><section><h2>먼저 이렇게 해 보세요</h2><ul><li class="first"><b>가장 먼저</b>진통제를 자주 드시는 편이면 줄이고, 물을 충분히 드세요.</li><li>혈압·혈당 관리가 콩팥을 지키는 데 가장 중요합니다.</li></ul></section><section><h2>한눈에 보기</h2><span class="tag less">줄이면 좋아요</span><div class="grid"><figure class="tile less"><img src="https://images.unsplash.com/photo-1760228865341-675704c22a5b?w=240&h=240&fit=crop&q=60&auto=format" alt="찌개 국물" loading="lazy" width="240" height="240"><figcaption>찌개 국물</figcaption></figure><figure class="tile less"><img src="https://images.unsplash.com/photo-1612927601601-6638404737ce?w=240&h=240&fit=crop&q=60&auto=format" alt="라면" loading="lazy" width="240" height="240"><figcaption>라면</figcaption></figure></div><span class="tag more">늘리면 좋아요</span><div class="grid"><figure class="tile more"><img src="https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=240&h=240&fit=crop&q=60&auto=format" alt="물" loading="lazy" width="240" height="240"><figcaption>물</figcaption></figure><figure class="tile more"><img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?w=240&h=240&fit=crop&q=60&auto=format" alt="채소" loading="lazy" width="240" height="240"><figcaption>채소</figcaption></figure></div></section><section><h2>더 자세히</h2><h3>신장을 지키는 생활</h3><ul><li>혈압과 혈당을 잘 조절하는 것이 신장을 지키는 가장 중요한 방법입니다.</li><li>짠 음식을 줄입니다.</li><li>진통소염제를 오래 자주 먹는 습관은 신장에 부담이 됩니다. 자주 먹는 약은 진료 때 알려 주세요.</li><li>건강보조제·한약은 신장에 부담이 될 수 있으니 의사와 상의합니다.</li><li>여름철 현장에서는 땀을 많이 흘리니 물을 자주 마셔 탈수를 막습니다.</li></ul></section><section class="warn"><h2>이럴 땐 바로 병원에 가세요</h2><p>몸이 붓거나 소변 양이 눈에 띄게 줄면 진료를 받으세요.</p></section><section><h2>병원에 갈 때</h2><p>가까운 내과(신장내과)에서 상담받을 수 있습니다.</p><ul><li>건강진단 결과표(개인표)를 가져가세요.</li><li>지금 먹고 있는 약·영양제 이름을 적어 가거나 사진으로 찍어 가세요.</li><li>언제부터 어떤 증상이 있었는지 간단히 적어 가면 진료가 빨라집니다.</li></ul></section><section><h2>도움받는 곳</h2><ul><li><a href="https://health.kdca.go.kr" rel="noopener">국가건강정보포털(질병관리청)</a></li></ul></section>
 <section><h2>다른 주제 보기</h2><div class="topics"><a href="bp.html">혈압</a><a href="glucose.html">혈당</a><a href="lipid.html">콜레스테롤·중성지방</a><a href="liver.html">간기능</a><a href="smoking.html">금연</a><a href="obesity.html">체중</a><a href="hearing.html">소음·청력</a><a href="lung.html">분진·폐</a><a href="metal.html">중금속</a><a href="sleep.html">야간작업·수면</a><a href="anemia.html">빈혈</a><a href="ecg.html">심장</a><a href="stretch.html">스트레칭</a></div></section>
 </main>
-<footer>이 안내는 일반적인 건강관리 정보이며 의사의 진단이나 치료를 대신하지 않습니다. 궁금한 점은 회사 안전보건팀에 문의해 주세요.</footer>
+<footer>이 안내는 일반적인 건강관리 정보이며 의사의 진단이나 치료를 대신하지 않습니다. 궁금한 점은 회사 안전보건팀에 문의해 주세요.<p class="credit">사진: Unsplash 무료 사진(작가 rawkkim, his_and, kobuagency, randyfath)</p></footer>
 </body>
 </html>
