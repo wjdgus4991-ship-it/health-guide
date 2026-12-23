@@ -26,8 +26,10 @@ li{margin:0 0 10px}
 .warn h2{color:#b4440d}
 a{color:var(--steel);font-weight:600}
 .btn{display:block;background:var(--steel);color:#fff;text-decoration:none;text-align:center;padding:13px;border-radius:10px;margin:0 0 10px}
-.topics{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 10px}
-.topics a{background:var(--paper);border-radius:999px;padding:7px 13px;text-decoration:none;font-size:16px}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;padding:0 0 10px}
+@media (min-width:560px){.topics{grid-template-columns:repeat(3,1fr)}}
+.topics a{display:flex;align-items:center;justify-content:center;min-height:46px;background:var(--paper);border-radius:10px;padding:6px 8px;text-decoration:none;text-align:center;font-size:16px;line-height:1.35;overflow-wrap:anywhere}
+details .topics{padding:10px 0 0}
 table{width:100%;border-collapse:collapse;margin:0 0 10px;font-size:16px}
 th,td{border-bottom:1px solid #d6dcda;padding:8px 6px;text-align:left;vertical-align:top}
 th{width:42%;color:var(--steel);font-weight:600}
@@ -73,7 +75,7 @@ footer{max-width:640px;margin:0 auto;padding:4px 18px 30px;font-size:14px;color:
 <body>
 <header><p>건강관리 안내</p><h1>주제별 건강관리</h1></header>
 <main>
-<section><p class="why">건강진단 결과나 하는 일에 맞는 주제를 눌러 보세요. 생활습관 관리법과 바로 병원에 가야 할 증상을 정리했습니다.</p><div class="topics"><a href="bp.html">혈압</a><a href="glucose.html">혈당</a><a href="lipid.html">콜레스테롤·중성지방</a><a href="liver.html">간기능</a><a href="smoking.html">금연</a><a href="obesity.html">체중</a><a href="hearing.html">소음·청력</a><a href="lung.html">분진·폐</a><a href="metal.html">중금속</a><a href="sleep.html">야간작업·수면</a><a href="anemia.html">빈혈</a><a href="kidney.html">신장</a><a href="ecg.html">심장</a><a href="stretch.html">스트레칭</a><a href="heat.html">더위·온열질환</a><a href="chemical.html">화학물질·피부·눈</a><a href="firstaid.html">응급처치</a><a href="stress.html">직무스트레스·마음 건강</a><a href="eye.html">눈 건강·용접 빛</a></div></section>
+<section><p class="why">건강진단 결과나 하는 일에 맞는 주제를 눌러 보세요. 생활습관 관리법과 바로 병원에 가야 할 증상을 정리했습니다.</p></section><section><h2>검진 수치 관리</h2><div class="topics"><a href="bp.html">혈압</a><a href="glucose.html">혈당</a><a href="lipid.html">콜레스테롤·중성지방</a><a href="liver.html">간기능</a><a href="kidney.html">신장</a><a href="anemia.html">빈혈</a><a href="ecg.html">심장</a></div></section><section><h2>작업환경·응급처치</h2><div class="topics"><a href="hearing.html">소음·청력</a><a href="lung.html">분진·폐</a><a href="metal.html">중금속</a><a href="chemical.html">화학물질·피부·눈</a><a href="eye.html">눈 건강·용접 빛</a><a href="heat.html">더위·온열질환</a><a href="firstaid.html">응급처치</a></div></section><section><h2>생활습관·마음 건강</h2><div class="topics"><a href="smoking.html">금연</a><a href="obesity.html">체중</a><a href="sleep.html">야간작업·수면</a><a href="stretch.html">스트레칭</a><a href="stress.html">직무스트레스·마음 건강</a></div></section>
 </main>
 <footer>이 안내는 일반적인 건강관리 정보이며 의사의 진단이나 치료를 대신하지 않습니다. 궁금한 점은 회사 안전보건팀에 문의해 주세요.</footer>
 </body>
